@@ -1,7 +1,15 @@
 {
-  "actualizado": "2026-12-06T23:28:52-05:00",
+  "actualizado": "2026-12-07T10:59:58-05:00",
   "fuente": "robot",
   "noticias": [
+    {
+      "titulo": "Licencias, APPA y miner&#237;a: los 10 cambios que marcaron la agenda ambiental de De la Espriella",
+      "url": "https://www.portafolio.co/sostenibilidad/licencias-appa-y-mineria-los-10-cambios-que-marcaron-la-agenda-ambiental-de-de-la-espriella-506228",
+      "medio": "Portafolio",
+      "fecha": "2026-12-07T00:09:00.000Z",
+      "imagen": "http://www.bing.com/th?id=ONUT.lIPoANvjNOA95xlc3QjsXQ&pid=News",
+      "resumen": "El Gobierno derog&#243; &#225;reas de protecci&#243;n, modific&#243; reglas de licenciamiento y abri&#243; debates sobre consulta previa."
+    },
     {
       "titulo": "M&#225;s de 48 mil hect&#225;reas en la mira: &#191;La miner&#237;a le est&#225; ganando terreno a la agricultura en el norte del Tolima?",
       "url": "https://www.ecosdelcombeima.com/tolima/nota-198511-mas-de-48-mil-hectareas-en-la-mira-la-mineria-le-esta-ganando-terreno-la",
@@ -1017,64 +1025,56 @@
       "imagen": "",
       "resumen": "",
       "sinFoto": true
-    },
-    {
-      "titulo": "Los mitos sobre las appa y zappas",
-      "url": "https://www.larepublica.co/analisis/daniel-briceno-montes-4466970/los-mitos-sobre-las-appa-y-zappas-4499604",
-      "medio": "La Rep&#250;blica",
-      "fecha": "2026-10-08T22:02:00.000Z",
-      "imagen": "https://img.lalr.co/cms/2026/08/25222240/1280x1720-Daniel_Briceno.jpg?size=xl&ratio=rr16_9&f=jpg",
-      "resumen": "El problema del campo no es la falta de tierra para cultivar, sino la falta de condiciones para producir en la que ya existe. Declarar una Appa no agrega ..."
     }
   ],
   "videos": [
     {
-      "id": "2I4bGVlswFs",
-      "titulo": "Derogará las APPA: ¿puede hacerlo qué implicaciones tendría para la seguridad alimentaria?"
+      "id": "bnudbLnpRP0",
+      "titulo": "MinAgricultura rechazó anunció de de la espriella de derogar las Appa: “Representaría un retroceso”"
     },
     {
-      "id": "sVWxebSIzVw",
-      "titulo": "¿Qué dicen sobre las APPA?"
+      "id": "sp0qkPmlsNU",
+      "titulo": "En las Áreas de Protección para la Producción de Alimentos también está incluida la agroindustria"
     },
     {
-      "id": "obK7iQ03W2k",
-      "titulo": "Proyecto de ley para frenar las Áreas de Protección para la Producción de Alimentos (APPA)"
+      "id": "vocMHfL4WIM",
+      "titulo": "¿Qué son las Áreas de Protección para la Producción de Alimentos – APPAS?"
     },
     {
-      "id": "u9_6PtXz0jU",
-      "titulo": "De La Espriella ordena desmontar las APPA en sus primeros ocho días de gobierno"
+      "id": "Cd-NvT2t5Rg",
+      "titulo": "Audiencia Pública: Áreas de Protección para la Producción de Alimentos y autonomía territorial"
     },
     {
-      "id": "9yGicEMk3Mw",
-      "titulo": "A pesar de su importancia estrategica, De La Espriella acaba las Áreas de Protección APPA."
+      "id": "XOnIAeLjlJM",
+      "titulo": "Jornada de Sensibilización sobre las Áreas de Protección para la Producción de Alimentos (APPA)."
     },
     {
-      "id": "zgqy-molPV4",
-      "titulo": "Informe jurídico 1055: Corte Constitucional condiciona APPA para proteger la autonomía territorial"
+      "id": "-n7zHOZG0Q4",
+      "titulo": "Áreas de protección para la producción de alimentos- TvAgro por Juan Gonzalo Angel Restrepo"
     },
     {
-      "id": "BPsE_IHJbDM",
-      "titulo": "Sustento jurídico de las APPA"
+      "id": "lQw21nF0RtI",
+      "titulo": "Desde el espacio de escucha sobre las Áreas de Protección para la Producción de Alimentos"
     },
     {
-      "id": "PVn9PhZ9Thg",
-      "titulo": "🌾⚖️ ¿Por qué la derecha quiere DEROGAR las APPA? | La VERDAD sobre la ley y nuestra comida 🇨🇴😤"
+      "id": "9E1Igpu3M9o",
+      "titulo": "Conoce de qué trata las Áreas de Protección  para la Producción de Alimentos, APPA"
     },
     {
-      "id": "A0vsa2JCfWs",
-      "titulo": "APPA - Áreas de Protección para la Producción de Alimentos"
+      "id": "MJSJGI5ef7o",
+      "titulo": "Conozca qué son las Áreas de Protección para la Producción de Alimentos – APPA"
     },
     {
-      "id": "Otfg-QmmG5w",
-      "titulo": "Áreas de Protección para la Producción de Alimentos - Brayan Mosquera Cerquera"
+      "id": "oblNHh0y0Ow",
+      "titulo": "Desde Jericó dialogando sobre las Áreas de Protección para la Producción de Alimentos APPA"
     },
     {
-      "id": "obK7iQ03W2k",
-      "titulo": "Proyecto de ley para frenar las Áreas de Protección para la Producción de Alimentos (APPA)"
+      "id": "YFjCJnQPLlM",
+      "titulo": "Socialización Áreas de Protección para la Producción de Alimentos APPA"
     },
     {
-      "id": "2I4bGVlswFs",
-      "titulo": "Derogará las APPA: ¿puede hacerlo qué implicaciones tendría para la seguridad alimentaria?"
+      "id": "k01CAM6hx0M",
+      "titulo": "🌾 Preguntas y respuestas sobre las Áreas de Protección para la Producción de Alimentos"
     }
   ]
 }
