@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T11:08:20-05:00",
+  "actualizado": "2026-12-08T20:59:13-05:00",
   "fuente": "robot",
   "noticias": [
     {
@@ -341,6 +341,14 @@
       "fecha": "2026-11-11T10:57:34.000Z",
       "imagen": "http://www.bing.com/th?id=ONUT.puYpsOqe73aK4sqea9RWHA&pid=News",
       "resumen": "Tolima y Santander concentran m&#225;s de 132.000 hect&#225;reas derogadas. La decisi&#243;n modifica el ordenamiento rural."
+    },
+    {
+      "titulo": "Gobierno elimina las APPA sobre cerca de un mill&#243;n de hect&#225;reas",
+      "url": "https://caracol.com.co/2026/11/11/gobierno-elimina-las-appa-sobre-cerca-de-un-millon-de-hectareas/",
+      "medio": "Caracol Radio",
+      "fecha": "2026-11-11T09:03:00.000Z",
+      "imagen": "https://caracol.com.co/resizer/v2/3QN7CZTC6RFR7KN74XRFMO56PI.jpeg?auth=a6841a2ed1efddc40eb592e25749fc874144d76825b9436a64e5b5a552c68638&quality=70&width=1200&height=675&smart=true",
+      "resumen": "El Ministerio de Agricultura anunci&#243; la derogatoria definitiva de las &#193;reas de Protecci&#243;n para la Producci&#243;n de Alimentos (APPA) en cerca de un mill&#243;n de hect&#225;reas distribuidas en 59 municipios de ..."
     },
     {
       "titulo": "Appa: ahora deciden los municipios",
@@ -1016,64 +1024,56 @@
       "fecha": "2026-10-10T15:23:00.000Z",
       "imagen": "https://larazon.co/wp-content/uploads/2026/06/724005175_1583057926516858_2826180670794835432_n-1024x683.jpg",
       "resumen": "El senador del Pacto Hist&#243;rico Iv&#225;n Cepeda convoc&#243; al ministro de Agricultura, Indalecio Dangond Baquero, a un debate de control pol&#237;tico que tendr&#225; lugar el martes 13 de octubre en el Congreso. La ..."
-    },
-    {
-      "titulo": "Iv&#225;n Cepeda cit&#243; a control pol&#237;tico al ministro de Agricultura, Indalecio Dangond: estas son las razones por las que deber&#225; responder ante el Congreso",
-      "url": "https://www.infobae.com/colombia/2026/10/10/ivan-cepeda-cito-a-control-politico-al-ministro-de-agricultura-indalecio-dangond-estas-son-las-razones-por-las-que-debera-responder-ante-el-congreso/",
-      "medio": "Infobae",
-      "fecha": "2026-10-10T13:48:00.000Z",
-      "imagen": "https://www.infobae.com/resizer/v2/MEMZAMFEQ5ED5IF24WHAFCWGRI.jpg?auth=2e590cd4cd78130c01d0630d3a0dc60c30be77b3f9018cdf818e10dbf6bd2060&smart=true&width=1200&height=630&quality=85",
-      "resumen": "Entre los asuntos que estar&#237;an en discusi&#243;n se encuentran las decisiones relacionadas con las &#193;reas de Protecci&#243;n para la Producci&#243;n de Alimentos (APPA) y el uso del agua ..."
     }
   ],
   "videos": [
     {
-      "id": "Cd-NvT2t5Rg",
-      "titulo": "Audiencia Pública: Áreas de Protección para la Producción de Alimentos y autonomía territorial"
+      "id": "2I4bGVlswFs",
+      "titulo": "Derogará las APPA: ¿puede hacerlo qué implicaciones tendría para la seguridad alimentaria?"
     },
     {
-      "id": "j-vdLsuw6-U",
-      "titulo": "#ElCampoNoPara | Especial APPA y producción alimentaria de Colombia"
+      "id": "Xp4JaIwtM_E",
+      "titulo": "Derogatoria de APPA reabre debate "
     },
     {
-      "id": "V1ZoywGMWys",
-      "titulo": "El Campo No Para | Derogatoria de las APPA y postulación SIPAM en Casanare"
+      "id": "obK7iQ03W2k",
+      "titulo": "Proyecto de ley para frenar las Áreas de Protección para la Producción de Alimentos (APPA)"
     },
     {
-      "id": "bnudbLnpRP0",
-      "titulo": "MinAgricultura rechazó anunció de de la espriella de derogar las Appa: “Representaría un retroceso”"
+      "id": "u9_6PtXz0jU",
+      "titulo": "De La Espriella ordena desmontar las APPA en sus primeros ocho días de gobierno"
     },
     {
-      "id": "0y7af2nuPgE",
-      "titulo": "Lo que son y lo que no son las APPA"
+      "id": "sVWxebSIzVw",
+      "titulo": "¿Qué dicen sobre las APPA?"
     },
     {
-      "id": "rANg5ZjEaMQ",
-      "titulo": "Las APPA como instrumento fundamental de la Reforma Agraria"
+      "id": "9yGicEMk3Mw",
+      "titulo": "A pesar de su importancia estrategica, De La Espriella acaba las Áreas de Protección APPA."
     },
     {
-      "id": "vocMHfL4WIM",
-      "titulo": "¿Qué son las Áreas de Protección para la Producción de Alimentos – APPAS?"
+      "id": "A7-ifx5j4GE",
+      "titulo": "Intervención Martha Carvajalino audiencia 'APPA y autonomía territorial' | Corte Constitucional"
     },
     {
-      "id": "sp0qkPmlsNU",
-      "titulo": "En las Áreas de Protección para la Producción de Alimentos también está incluida la agroindustria"
+      "id": "wqVm79PC-HI",
+      "titulo": "Postura Crítica Áreas de Protección para la Producción de Alimentos -APPA"
     },
     {
-      "id": "Cd-NvT2t5Rg",
-      "titulo": "Audiencia Pública: Áreas de Protección para la Producción de Alimentos y autonomía territorial"
+      "id": "zgqy-molPV4",
+      "titulo": "Informe jurídico 1055: Corte Constitucional condiciona APPA para proteger la autonomía territorial"
     },
     {
-      "id": "9E1Igpu3M9o",
-      "titulo": "Conoce de qué trata las Áreas de Protección  para la Producción de Alimentos, APPA"
+      "id": "BPsE_IHJbDM",
+      "titulo": "Sustento jurídico de las APPA"
     },
     {
-      "id": "A0vsa2JCfWs",
-      "titulo": "APPA - Áreas de Protección para la Producción de Alimentos"
+      "id": "PVn9PhZ9Thg",
+      "titulo": "🌾⚖️ ¿Por qué la derecha quiere DEROGAR las APPA? | La VERDAD sobre la ley y nuestra comida 🇨🇴😤"
     },
     {
-      "id": "Otfg-QmmG5w",
-      "titulo": "Áreas de Protección para la Producción de Alimentos - Brayan Mosquera Cerquera"
+      "id": "PF0W69UuXk8",
+      "titulo": "Intervención de la ministra sobre las Áreas de Protección para la Producción de Alimentos (APPA)"
     }
   ]
 }
